@@ -577,6 +577,34 @@ footer small{color:#9b7882;letter-spacing:1px}
 @keyframes cartoonBob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
 @media(prefers-reduced-motion:reduce){.intro:before,.hero:before,.big-heart,footer .footer-heart{animation:none}}
 
+
+/* Hugging stick-figure animation */
+.hug-scene{padding:72px 18px 82px;text-align:center;background:linear-gradient(180deg,#fff5f7,#ffe8ee)}
+.hug-scene .hug-kicker{color:#9b596d;font-size:11px;font-weight:800;letter-spacing:2px;margin-bottom:12px}
+.hug-scene h2{font:800 clamp(28px,6vw,44px) Arial,sans-serif;color:#24191d;margin-bottom:8px}
+.hug-scene .hug-caption{color:#79515e;font-size:15px;line-height:1.7;margin:0 auto 16px;max-width:430px}
+.hug-art{display:block;width:min(100%,510px);height:auto;margin:0 auto;overflow:visible}
+.hug-ground{stroke:#e7a8b8;stroke-width:4;stroke-linecap:round}
+.hug-person{transform-box:fill-box;transform-origin:center bottom}
+.hug-left{animation:leanInLeft 3.2s ease-in-out infinite}
+.hug-right{animation:leanInRight 3.2s ease-in-out infinite}
+.hug-line{fill:none;stroke:#24191d;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+.hug-head{fill:#f2bfcb;stroke:#24191d;stroke-width:5}
+.hug-hair{fill:#24191d}
+.hug-smile{fill:none;stroke:#24191d;stroke-width:3;stroke-linecap:round}
+.hug-arm-left{transform-box:fill-box;transform-origin:0% 0%;animation:leftArm 3.2s ease-in-out infinite}
+.hug-arm-right{transform-box:fill-box;transform-origin:100% 0%;animation:rightArm 3.2s ease-in-out infinite}
+.hug-heart{transform-box:fill-box;transform-origin:center;animation:floatHeart 2.2s ease-in-out infinite}
+.hug-heart.h2{animation-delay:.7s}.hug-heart.h3{animation-delay:1.3s}
+.hug-sparkle{fill:#d9859b;animation:sparkle 2s ease-in-out infinite}
+@keyframes leanInLeft{0%,15%,100%{transform:translateX(0) rotate(0)}45%,75%{transform:translateX(22px) rotate(5deg)}}
+@keyframes leanInRight{0%,15%,100%{transform:translateX(0) rotate(0)}45%,75%{transform:translateX(-22px) rotate(-5deg)}}
+@keyframes leftArm{0%,15%,100%{transform:rotate(0)}45%,75%{transform:rotate(-20deg)}}
+@keyframes rightArm{0%,15%,100%{transform:rotate(0)}45%,75%{transform:rotate(20deg)}}
+@keyframes floatHeart{0%,100%{transform:translateY(0) scale(.9);opacity:.75}50%{transform:translateY(-15px) scale(1.12);opacity:1}}
+@keyframes sparkle{0%,100%{opacity:.35;transform:scale(.8)}50%{opacity:1;transform:scale(1.2)}}
+@media(prefers-reduced-motion:reduce){.hug-person,.hug-arm-left,.hug-arm-right,.hug-heart,.hug-sparkle{animation:none!important}}
+
 </style>
 </head>
 
@@ -693,6 +721,38 @@ footer small{color:#9b7882;letter-spacing:1px}
             I just wish for another beautiful chapter.
         </p>
 
+    </section>
+
+
+    <!-- ANIMATED HUG -->
+    <section class="hug-scene reveal" aria-label="A sweet animated cartoon of two people hugging">
+      <div class="hug-kicker">A LITTLE HUG, JUST FOR YOU</div>
+      <h2>Even a hug says “I'm sorry” 💗</h2>
+      <p class="hug-caption">A small cartoon moment of two people coming together for a warm hug.</p>
+      <svg class="hug-art" viewBox="0 0 400 300" role="img" aria-label="Two cute stick-figure characters lean together and hug while little pink hearts float above them">
+        <path class="hug-ground" d="M70 263 Q200 276 330 263"/>
+        <g class="hug-person hug-left">
+          <circle class="hug-head" cx="137" cy="91" r="29"/>
+          <path class="hug-hair" d="M108 89 Q105 56 137 57 Q166 58 166 88 Q151 72 136 76 Q123 76 108 89Z"/>
+          <path class="hug-smile" d="M128 101 Q137 110 146 101"/>
+          <path class="hug-line" d="M137 122 L137 213 M137 213 L112 258 M137 213 L158 258"/>
+          <path class="hug-line" d="M137 145 L100 183"/>
+          <path class="hug-line hug-arm-left" d="M137 145 Q176 155 210 190"/>
+        </g>
+        <g class="hug-person hug-right">
+          <circle class="hug-head" cx="263" cy="91" r="29"/>
+          <path class="hug-hair" d="M234 86 Q235 56 265 57 Q292 58 292 91 Q277 76 263 76 Q248 76 234 86Z"/>
+          <path class="hug-smile" d="M254 101 Q263 110 272 101"/>
+          <path class="hug-line" d="M263 122 L263 213 M263 213 L242 258 M263 213 L288 258"/>
+          <path class="hug-line" d="M263 145 L300 183"/>
+          <path class="hug-line hug-arm-right" d="M263 145 Q224 155 190 190"/>
+        </g>
+        <path class="hug-heart" d="M198 57 C183 43 165 63 198 87 C231 63 213 43 198 57Z" fill="#e99caf"/>
+        <path class="hug-heart h2" d="M91 113 C83 105 72 116 91 130 C110 116 99 105 91 113Z" fill="#e99caf"/>
+        <path class="hug-heart h3" d="M311 113 C303 105 292 116 311 130 C330 116 319 105 311 113Z" fill="#e99caf"/>
+        <path class="hug-sparkle" d="M65 75 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4Z"/>
+        <path class="hug-sparkle" d="M337 70 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3Z"/>
+      </svg>
     </section>
 
     <!-- DECEMBER INVITATION -->
