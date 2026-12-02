@@ -529,6 +529,54 @@ footer strong{color:#F2BFCB}
 .reveal{transition:opacity .6s ease}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
 
+
+/* Playful cartoon redesign — black ink + powder pink */
+:root{--pink:#f2bfcb;--rose:#e99caf;--dark:#fff5f7;--white:#24191d;--gold:#d9859b}
+body{background:#fff5f7;color:#24191d;font-family:Arial,Helvetica,sans-serif}
+.intro{background:#fff0f4;color:#24191d}
+.intro:before{content:"🐰";font-size:54px;margin-bottom:16px;animation:cartoonBob 2s ease-in-out infinite}
+.intro-label,.intro p{color:#79515e;letter-spacing:2px}
+.intro h1,.hero h1,.section h2,.invitation h2,.letter .salutation,.letter .signature,footer p{font-family:Arial,Helvetica,sans-serif;font-weight:800;color:#24191d;text-shadow:none;animation:none}
+.intro h1{font-size:clamp(36px,8vw,58px)}
+.envelope{filter:none;animation:cartoonBob 2.8s ease-in-out infinite}
+.envelope-base{background:#f2bfcb;border:3px solid #24191d;border-radius:14px}
+.flap{background:#e99caf;border-bottom:3px solid #24191d}
+.envelope-heart{font-size:32px}
+.open-btn,.action-btn,button{background:#f2bfcb;color:#24191d;border:2px solid #24191d;border-radius:999px;box-shadow:0 5px 0 #24191d;font-weight:800;letter-spacing:0;padding:14px 24px}
+.open-btn:hover,.action-btn:hover,button:hover{background:#e99caf;color:#24191d;transform:translateY(-2px);box-shadow:0 7px 0 #24191d}
+.main{background:#fff5f7}
+.hero{background:radial-gradient(circle at 50% 45%,#ffe1e8 0,#fff5f7 65%);padding-top:55px}
+.hero:before{content:"🐻";display:block;font-size:clamp(54px,10vw,82px);margin-bottom:14px;animation:cartoonBob 2.5s ease-in-out infinite}
+.eyebrow,.section-label,.invitation .date{color:#9b596d;letter-spacing:2px;font-weight:800}
+.hero h1{font-size:clamp(42px,10vw,88px);letter-spacing:-.05em;line-height:1.05}
+.hero h2{font-family:Arial,Helvetica,sans-serif;font-size:clamp(14px,3vw,20px);font-weight:800;letter-spacing:1px;color:#a65f74}
+.hero .intro-text{font-family:Arial,Helvetica,sans-serif;color:#60454d;line-height:1.8}
+.scroll{color:#9b596d;animation:none}
+.section{padding:75px 20px}
+.section h2{font-size:clamp(30px,6vw,48px);margin-bottom:24px}
+.letter{background:#fff;border:2px solid #24191d;border-radius:22px;box-shadow:7px 7px 0 #f2bfcb;backdrop-filter:none;color:#49343b;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.9}
+.letter .salutation{font-size:25px;color:#b66b80}
+.letter strong{color:#9d5269}
+.letter .signature{font-size:20px;color:#a65f74}
+.heart-moment{background:#ffe8ee;border-top:2px dashed #e7a8b8;border-bottom:2px dashed #e7a8b8}
+.big-heart{font-size:70px;filter:none;animation:cartoonBob 1.8s ease-in-out infinite}
+.heart-moment p{font-family:Arial,Helvetica,sans-serif;color:#593b45;font-weight:700}
+.invitation{background:#fff;border:2px solid #24191d;border-radius:26px;box-shadow:8px 8px 0 #f2bfcb}
+.invitation:before{content:"💗";font-size:25px}
+.invitation:after{content:"🐻";font-size:25px}
+.invitation h2{font-size:clamp(38px,8vw,62px);margin:20px 0;color:#a65f74}
+.invitation p{font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.85;color:#60454d}
+.invitation .question{font-family:Arial,Helvetica,sans-serif;font-size:clamp(22px,4vw,30px);font-weight:800;color:#a65f74}
+.action-btn.yes{background:#f2bfcb;color:#24191d;border:2px solid #24191d;box-shadow:0 5px 0 #24191d}
+.response{font-family:Arial,Helvetica,sans-serif!important;color:#9b5268!important;font-size:16px!important;font-weight:700}
+footer{background:#fff0f4;border-top:2px solid #f2bfcb;color:#79515e}
+footer .footer-heart{animation:cartoonBob 1.8s infinite}
+footer p{font-size:26px;color:#a65f74}
+footer small{color:#9b7882;letter-spacing:1px}
+.reveal{transition:opacity .6s ease,transform .6s ease}
+@keyframes cartoonBob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
+@media(prefers-reduced-motion:reduce){.intro:before,.hero:before,.big-heart,footer .footer-heart{animation:none}}
+
 </style>
 </head>
 
