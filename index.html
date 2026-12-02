@@ -88,6 +88,31 @@ footer{color:#9b858c}
 @keyframes flowerSway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(4deg)}}
 @media(prefers-reduced-motion:reduce){.bunny-left,.bunny-right,.tiny-heart,.flower{animation:none!important}}
 
+
+/* A sealed love note and a gentle kneeling apology scene */
+.envelope-wrap{display:grid;place-items:center;padding:8px 0 30px}
+.envelope{position:relative;width:min(100%,330px);height:205px;filter:drop-shadow(0 12px 18px #6b3d4a16);animation:envelopeBob 4s ease-in-out infinite}
+.envelope-back{position:absolute;inset:18px 0 0;background:#e8bdc7;border-radius:12px}
+.envelope-paper{position:absolute;z-index:1;left:10%;top:0;width:80%;height:150px;border:1px solid #f0dce1;border-radius:8px;background:#fffdfd;display:grid;place-items:center;color:#9f6877;font-family:Georgia,serif;font-style:italic;font-size:20px;animation:paperPeek 4s ease-in-out infinite}
+.envelope-front{position:absolute;z-index:2;inset:66px 0 0;background:#f1d1d8;clip-path:polygon(0 0,50% 62%,100% 0,100% 100%,0 100%);border-radius:0 0 12px 12px}
+.envelope-flap{position:absolute;z-index:3;inset:18px 0 auto;height:112px;background:#e5b6c2;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;animation:flapOpen 4s ease-in-out infinite}
+.envelope-seal{position:absolute;z-index:4;left:50%;top:100px;transform:translateX(-50%);width:39px;height:39px;border-radius:50%;background:#c98598;color:white;display:grid;place-items:center;font-size:22px;box-shadow:0 2px 5px #75445220}
+.envelope-label{margin:0 0 14px;text-align:center;color:#a66f7d;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+@keyframes envelopeBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes paperPeek{0%,15%,100%{transform:translateY(35px)}45%,75%{transform:translateY(-5px)}}
+@keyframes flapOpen{0%,15%,100%{transform:rotateX(0)}45%,75%{transform:rotateX(180deg)}}
+.kneel-card{background:linear-gradient(145deg,#fff4f5,#f8e9ec);border:1px solid #ecd9de;border-radius:16px;padding:20px 10px 14px;text-align:center}
+.kneel-card svg{display:block;width:min(100%,460px);height:auto;margin:auto}
+.kneel-caption{font-size:13px;color:#8a747b;margin:8px 0 0}
+.guy{transform-box:fill-box;transform-origin:center bottom;animation:kneelMotion 4.5s ease-in-out infinite}
+.girl{transform-box:fill-box;transform-origin:center bottom;animation:greetMotion 4.5s ease-in-out infinite}
+.offer-flower{transform-box:fill-box;transform-origin:bottom center;animation:flowerOffer 4.5s ease-in-out infinite}
+.float-heart{animation:heartFloat 2.5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes kneelMotion{0%,15%,100%{transform:translateY(-16px) rotate(-2deg)}38%,75%{transform:translateY(5px) rotate(0)}}
+@keyframes greetMotion{0%,15%,100%{transform:translateX(0)}45%,75%{transform:translateX(-5px)}}
+@keyframes flowerOffer{0%,15%,100%{transform:rotate(-12deg)}45%,75%{transform:rotate(8deg)}}
+@media(prefers-reduced-motion:reduce){.envelope,.envelope-paper,.envelope-flap,.guy,.girl,.offer-flower,.float-heart{animation:none!important}}
+
 </style>
 </head>
 <body>
@@ -99,6 +124,18 @@ footer{color:#9b858c}
 </header>
 
 <section>
+  
+<div class="envelope-wrap" aria-label="An animated pink envelope with a heart seal">
+  <p class="envelope-label">A little note, just for you</p>
+  <div class="envelope">
+    <div class="envelope-back"></div>
+    <div class="envelope-paper">For Thobeka ♡</div>
+    <div class="envelope-front"></div>
+    <div class="envelope-flap"></div>
+    <div class="envelope-seal">♡</div>
+  </div>
+</div>
+
   <p class="eyebrow">I owe you an apology</p>
   <div class="letter">
     <p>Thobeka,</p>
@@ -111,46 +148,49 @@ footer{color:#9b858c}
 </section>
 
 <section>
-  <p class="eyebrow">A little moment for us</p>
-  <div class="hug bunny-hug">
-    <svg viewBox="0 0 420 270" role="img" aria-label="Two sweet cartoon bunnies cuddling in a gentle hug, with a few delicate flowers">
-      <!-- small hand-drawn flowers -->
-      <g class="flower flower-one" stroke="#b98791" stroke-width="2" fill="#f5dce1">
-        <path d="M54 207 Q49 183 61 165" fill="none"/><circle cx="62" cy="158" r="6"/><circle cx="72" cy="165" r="6"/><circle cx="62" cy="174" r="6"/><circle cx="52" cy="165" r="6"/><circle cx="62" cy="165" r="3" fill="#d5a65f"/>
+  <p class="eyebrow">A little moment for you</p>
+  <div class="kneel-card">
+    <svg viewBox="0 0 460 285" role="img" aria-label="A sweet cartoon of Philani kneeling and offering Thobeka a flower">
+      <path d="M45 247 Q230 263 415 247" fill="none" stroke="#dfc8cd" stroke-width="3" stroke-linecap="round"/>
+      <g fill="#f5dce1" stroke="#bd8796" stroke-width="2">
+        <path d="M52 222 Q44 197 58 178" fill="none"/><circle cx="59" cy="171" r="6"/><circle cx="69" cy="178" r="6"/><circle cx="59" cy="187" r="6"/><circle cx="49" cy="178" r="6"/>
+        <path d="M405 222 Q414 197 400 178" fill="none"/><circle cx="399" cy="171" r="6"/><circle cx="409" cy="178" r="6"/><circle cx="399" cy="187" r="6"/><circle cx="389" cy="178" r="6"/>
       </g>
-      <g class="flower flower-two" stroke="#b98791" stroke-width="2" fill="#f5dce1">
-        <path d="M365 207 Q371 183 359 165" fill="none"/><circle cx="358" cy="158" r="6"/><circle cx="368" cy="165" r="6"/><circle cx="358" cy="174" r="6"/><circle cx="348" cy="165" r="6"/><circle cx="358" cy="165" r="3" fill="#d5a65f"/>
+      <g class="girl">
+        <path d="M303 128 Q290 83 324 68 Q357 58 369 98 L364 145Z" fill="#49363a"/>
+        <circle cx="334" cy="111" r="30" fill="#a96f57"/>
+        <path d="M306 108 Q304 75 336 78 Q365 80 365 111 Q351 92 329 95 Q317 103 306 108" fill="#49363a"/>
+        <circle cx="324" cy="113" r="2.7" fill="#302326"/><circle cx="344" cy="113" r="2.7" fill="#302326"/>
+        <path d="M329 126 Q335 131 341 126" fill="none" stroke="#754b4a" stroke-width="2" stroke-linecap="round"/>
+        <path d="M308 145 Q335 132 361 147 L380 232 L291 232Z" fill="#e7b7c2" stroke="#bd8796" stroke-width="2"/>
+        <path d="M309 160 Q288 174 281 195" fill="none" stroke="#a96f57" stroke-width="10" stroke-linecap="round"/>
+        <path d="M360 159 Q379 176 382 194" fill="none" stroke="#a96f57" stroke-width="10" stroke-linecap="round"/>
       </g>
-      <path d="M92 226 Q210 238 328 226" fill="none" stroke="#d9c4c8" stroke-width="3" stroke-linecap="round"/>
-      <!-- left bunny -->
-      <g class="bunny bunny-left">
-        <path class="ear" d="M142 91 Q111 18 130 16 Q150 15 158 85Z"/>
-        <path class="ear inner-ear" d="M139 75 Q124 31 133 30 Q143 30 149 77Z"/>
-        <path class="ear ear-second" d="M161 84 Q158 28 176 30 Q191 35 174 94Z"/>
-        <ellipse class="bunny-body" cx="158" cy="171" rx="49" ry="57"/>
-        <circle class="bunny-head" cx="160" cy="112" r="39"/>
-        <circle class="cheek" cx="137" cy="125" r="8"/><circle class="cheek" cx="183" cy="125" r="8"/>
-        <circle class="eye" cx="147" cy="108" r="3.5"/><circle class="eye" cx="173" cy="108" r="3.5"/>
-        <path class="nose" d="M156 117 Q160 113 164 117 Q160 124 156 117Z"/>
-        <path class="bunny-smile" d="M160 123 Q153 131 148 125 M160 123 Q167 131 172 125"/>
-        <path class="paw" d="M188 148 Q207 141 219 157 Q225 168 212 173 Q199 171 187 162Z"/>
+      <g class="guy">
+        <path d="M105 212 Q145 202 182 218 L195 238 L130 238Z" fill="#39404b"/>
+        <path d="M171 216 Q205 211 230 229 L249 239 L192 239Z" fill="#39404b"/>
+        <path d="M133 164 Q159 145 190 165 L208 213 L159 222 L125 198Z" fill="#7890a0" stroke="#526a79" stroke-width="2"/>
+        <circle cx="163" cy="125" r="27" fill="#9b674f"/>
+        <path d="M137 121 Q136 91 164 94 Q190 96 190 120 Q175 107 158 111 Q147 118 137 121" fill="#292326"/>
+        <circle cx="154" cy="127" r="2.5" fill="#292326"/><circle cx="173" cy="127" r="2.5" fill="#292326"/>
+        <path d="M158 139 Q164 144 170 139" fill="none" stroke="#70483e" stroke-width="2" stroke-linecap="round"/>
+        <path d="M185 172 Q212 166 237 151" fill="none" stroke="#9b674f" stroke-width="12" stroke-linecap="round"/>
+        <path d="M235 152 Q252 144 266 147" fill="none" stroke="#9b674f" stroke-width="9" stroke-linecap="round"/>
+        <path d="M124 188 Q103 199 93 219" fill="none" stroke="#9b674f" stroke-width="11" stroke-linecap="round"/>
+        <path d="M92 219 Q115 228 141 222" fill="none" stroke="#9b674f" stroke-width="10" stroke-linecap="round"/>
+        <g class="offer-flower">
+          <path d="M267 151 Q279 125 282 104" fill="none" stroke="#6f9671" stroke-width="4" stroke-linecap="round"/>
+          <path d="M279 126 Q264 115 258 124 Q269 137 279 126" fill="#8eaf8a"/>
+          <g fill="#f0cbd3" stroke="#c58b9a" stroke-width="1.5">
+            <ellipse cx="282" cy="93" rx="7" ry="13"/><ellipse cx="282" cy="93" rx="7" ry="13" transform="rotate(72 282 104)"/><ellipse cx="282" cy="93" rx="7" ry="13" transform="rotate(144 282 104)"/><ellipse cx="282" cy="93" rx="7" ry="13" transform="rotate(216 282 104)"/><ellipse cx="282" cy="93" rx="7" ry="13" transform="rotate(288 282 104)"/>
+          </g>
+          <circle cx="282" cy="104" r="5" fill="#d6a75f"/>
+        </g>
       </g>
-      <!-- right bunny -->
-      <g class="bunny bunny-right">
-        <path class="ear" d="M257 88 Q241 25 260 21 Q279 20 273 91Z"/>
-        <path class="ear inner-ear" d="M261 75 Q251 35 261 34 Q271 35 267 77Z"/>
-        <path class="ear ear-second" d="M277 88 Q282 35 299 40 Q311 47 289 98Z"/>
-        <ellipse class="bunny-body" cx="267" cy="171" rx="49" ry="57"/>
-        <circle class="bunny-head" cx="264" cy="112" r="39"/>
-        <circle class="cheek" cx="241" cy="125" r="8"/><circle class="cheek" cx="287" cy="125" r="8"/>
-        <circle class="eye" cx="251" cy="108" r="3.5"/><circle class="eye" cx="277" cy="108" r="3.5"/>
-        <path class="nose" d="M260 117 Q264 113 268 117 Q264 124 260 117Z"/>
-        <path class="bunny-smile" d="M264 123 Q257 131 252 125 M264 123 Q271 131 276 125"/>
-        <path class="paw" d="M231 148 Q213 141 201 157 Q195 168 208 173 Q221 171 233 162Z"/>
-      </g>
-      <path class="tiny-heart" d="M210 70 C199 58 185 74 210 91 C235 74 221 58 210 70Z"/>
+      <path class="float-heart" d="M230 70 C220 59 207 74 230 91 C253 74 240 59 230 70Z" fill="#d99eac"/>
+      <path d="M195 82 Q205 71 214 81" fill="none" stroke="#d99eac" stroke-width="2" stroke-linecap="round"/>
     </svg>
-    <p class="caption">A warm little hug, just because.</p>
+    <p class="kneel-caption">A small flower, a sincere apology, and all my heart.</p>
   </div>
 </section>
 
