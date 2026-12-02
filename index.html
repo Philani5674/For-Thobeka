@@ -39,6 +39,29 @@ h2{font-size:25px;letter-spacing:-.03em;margin:0 0 20px}
 .invite p{margin:0;color:#514b49}
 footer{padding:32px 0 10px;color:var(--muted);font-size:13px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important}}
+
+/* Soft feminine accents — gentle, not overdone */
+:root{--ink:#292326;--paper:#fff9f8;--pink:#e8b8c2;--muted:#82757a}
+body{background:linear-gradient(180deg,#fff9f8 0%,#fff 52%,#fff8f7 100%);color:var(--ink)}
+header{border-bottom:1px solid #eedfe2;position:relative}
+header:after{content:"♡";display:block;color:#d99eac;font-size:23px;margin-top:18px}
+header p,.eyebrow{color:#a66f7d}
+h1{color:#392d32}
+header .sub{color:#75666b}
+section{border-bottom:1px solid #f0e3e5}
+.letter{background:#fffdfd;border:1px solid #f0e1e4;border-radius:14px;padding:clamp(20px,4vw,34px);box-shadow:0 8px 28px #6b3d4a0a}
+.letter p:first-child{color:#a66f7d;font-weight:700}
+.signature{color:#a66f7d}
+.hug{background:linear-gradient(145deg,#fff1f3,#f8eeee);border:1px solid #ecd9de;border-radius:16px}
+.face{fill:#fffaf9}
+.ink{stroke:#30282b}
+.hug .caption{color:#8a747b}
+.invite{background:linear-gradient(145deg,#fff,#fff6f7);border:1px solid #eedde1;border-radius:15px;box-shadow:0 8px 25px #6b3d4a0a}
+.invite h2{color:#9f6877}
+.invite p{color:#5e5357}
+footer{color:#9b858c}
+@media(max-width:480px){main{padding:42px 19px 30px}.letter{font-size:16px}}
+
 </style>
 </head>
 <body>
