@@ -62,6 +62,32 @@ section{border-bottom:1px solid #f0e3e5}
 footer{color:#9b858c}
 @media(max-width:480px){main{padding:42px 19px 30px}.letter{font-size:16px}}
 
+
+/* Delicate romantic details and animated bunny hug */
+.bunny-hug{background:linear-gradient(145deg,#fff4f5,#f8e9ec);border:1px solid #ecd9de;padding:24px 12px 16px}
+.bunny-hug svg{width:min(100%,440px)}
+.bunny-body{fill:#fffaf8;stroke:#67545a;stroke-width:3}
+.bunny-head{fill:#fffdfb;stroke:#67545a;stroke-width:3}
+.ear{fill:#fffaf8;stroke:#67545a;stroke-width:3;stroke-linejoin:round}
+.inner-ear{fill:#e9b8c4;stroke:none}
+.ear-second{fill:#fffaf8}
+.eye{fill:#403238}
+.cheek{fill:#edc1ca;opacity:.85}
+.nose{fill:#bd8796}
+.bunny-smile{fill:none;stroke:#67545a;stroke-width:2;stroke-linecap:round}
+.paw{fill:#fffaf8;stroke:#67545a;stroke-width:3;stroke-linejoin:round}
+.bunny{transform-box:fill-box;transform-origin:center bottom}
+.bunny-left{animation:bunnyLeft 4.2s ease-in-out infinite}
+.bunny-right{animation:bunnyRight 4.2s ease-in-out infinite}
+.tiny-heart{fill:#d99eac;animation:heartFloat 2.5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.flower{transform-box:fill-box;transform-origin:center bottom;animation:flowerSway 3.5s ease-in-out infinite}
+.flower-two{animation-delay:.8s}
+@keyframes bunnyLeft{0%,20%,100%{transform:translateX(0) rotate(0)}45%,75%{transform:translateX(13px) rotate(3deg)}}
+@keyframes bunnyRight{0%,20%,100%{transform:translateX(0) rotate(0)}45%,75%{transform:translateX(-13px) rotate(-3deg)}}
+@keyframes heartFloat{0%,100%{transform:translateY(0) scale(.9);opacity:.7}50%{transform:translateY(-9px) scale(1.08);opacity:1}}
+@keyframes flowerSway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(4deg)}}
+@media(prefers-reduced-motion:reduce){.bunny-left,.bunny-right,.tiny-heart,.flower{animation:none!important}}
+
 </style>
 </head>
 <body>
@@ -69,50 +95,70 @@ footer{color:#9b858c}
 <header>
   <p>A message for you</p>
   <h1>Thobeka.</h1>
-  <div class="sub">I wanted to say this properly, without making excuses.</div>
+  <div class="sub">A little note from Philani, with love.</div>
 </header>
 
 <section>
   <p class="eyebrow">I owe you an apology</p>
   <div class="letter">
-    <p>Thobeka, ngiyaxolisa.</p>
-    <p>Ngiyazi ukuthi ukulike isithombe samantombazane owapostayo bekungakufanele. Ngiyabona ukuthi kungakuzwisa ubuhlungu, futhi angifuni ukukwenza sengathi akuyona into enkulu.</p>
-    <p>Angizami ukwenza izaba. Bekufanele ngicabange ngemizwa yakho ngaphambi kokwenza lokho. Ngiyaxolisa ngokukuphatha ngaleyo ndlela, futhi angifuni ukukuphinda.</p>
-    <p>Ngisakukhathalela. Ngingathanda ukukubona ngoDecember, sikhulume kahle futhi ngikulalele. Kodwa ngizohlonipha indlela ozizwa ngayo, noma ngabe yini oyinqumayo.</p>
+    <p>Thobeka,</p>
+    <p>Ngiyazi ukuthi ukuliker isithombe samantombazane owapostayo akukho right. Angifuni ukwenza sengathi akuyona into enkulu.</p>
+    <p>Akuyona inhloso yami ukukuphela umoya. Ngiyazi ukuthi awukho right futhi unezinkinga; angizami ukukubangela esinye stress.</p>
+    <p>Ngisafisa sithole iskhathi next of next week sibonane.</p>
     <p>Ngiyaxolisa ngempela.</p>
     <p class="signature">— Philani</p>
   </div>
 </section>
 
 <section>
-  <p class="eyebrow">Just a little moment</p>
-  <div class="hug">
-    <svg viewBox="0 0 360 230" role="img" aria-label="Two simple cartoon people gently leaning in and hugging">
-      <path d="M65 207 Q180 215 295 207" fill="none" stroke="#c9bdbb" stroke-width="3" stroke-linecap="round"/>
-      <g class="person left">
-        <circle class="face" cx="126" cy="65" r="25"/>
-        <path class="ink" d="M126 92 L126 163 M126 163 L105 204 M126 163 L145 204 M126 111 L98 145"/>
-        <path class="ink arm-left" d="M126 111 Q162 116 190 151"/>
-        <path class="smile" d="M119 72 Q126 79 133 72"/>
-        <circle cx="117" cy="64" r="2.5" fill="#242020"/><circle cx="135" cy="64" r="2.5" fill="#242020"/>
+  <p class="eyebrow">A little moment for us</p>
+  <div class="hug bunny-hug">
+    <svg viewBox="0 0 420 270" role="img" aria-label="Two sweet cartoon bunnies cuddling in a gentle hug, with a few delicate flowers">
+      <!-- small hand-drawn flowers -->
+      <g class="flower flower-one" stroke="#b98791" stroke-width="2" fill="#f5dce1">
+        <path d="M54 207 Q49 183 61 165" fill="none"/><circle cx="62" cy="158" r="6"/><circle cx="72" cy="165" r="6"/><circle cx="62" cy="174" r="6"/><circle cx="52" cy="165" r="6"/><circle cx="62" cy="165" r="3" fill="#d5a65f"/>
       </g>
-      <g class="person right">
-        <circle class="face" cx="234" cy="65" r="25"/>
-        <path class="ink" d="M234 92 L234 163 M234 163 L215 204 M234 163 L255 204 M234 111 L262 145"/>
-        <path class="ink arm-right" d="M234 111 Q198 116 170 151"/>
-        <path class="smile" d="M227 72 Q234 79 241 72"/>
-        <circle cx="225" cy="64" r="2.5" fill="#242020"/><circle cx="243" cy="64" r="2.5" fill="#242020"/>
+      <g class="flower flower-two" stroke="#b98791" stroke-width="2" fill="#f5dce1">
+        <path d="M365 207 Q371 183 359 165" fill="none"/><circle cx="358" cy="158" r="6"/><circle cx="368" cy="165" r="6"/><circle cx="358" cy="174" r="6"/><circle cx="348" cy="165" r="6"/><circle cx="358" cy="165" r="3" fill="#d5a65f"/>
       </g>
+      <path d="M92 226 Q210 238 328 226" fill="none" stroke="#d9c4c8" stroke-width="3" stroke-linecap="round"/>
+      <!-- left bunny -->
+      <g class="bunny bunny-left">
+        <path class="ear" d="M142 91 Q111 18 130 16 Q150 15 158 85Z"/>
+        <path class="ear inner-ear" d="M139 75 Q124 31 133 30 Q143 30 149 77Z"/>
+        <path class="ear ear-second" d="M161 84 Q158 28 176 30 Q191 35 174 94Z"/>
+        <ellipse class="bunny-body" cx="158" cy="171" rx="49" ry="57"/>
+        <circle class="bunny-head" cx="160" cy="112" r="39"/>
+        <circle class="cheek" cx="137" cy="125" r="8"/><circle class="cheek" cx="183" cy="125" r="8"/>
+        <circle class="eye" cx="147" cy="108" r="3.5"/><circle class="eye" cx="173" cy="108" r="3.5"/>
+        <path class="nose" d="M156 117 Q160 113 164 117 Q160 124 156 117Z"/>
+        <path class="bunny-smile" d="M160 123 Q153 131 148 125 M160 123 Q167 131 172 125"/>
+        <path class="paw" d="M188 148 Q207 141 219 157 Q225 168 212 173 Q199 171 187 162Z"/>
+      </g>
+      <!-- right bunny -->
+      <g class="bunny bunny-right">
+        <path class="ear" d="M257 88 Q241 25 260 21 Q279 20 273 91Z"/>
+        <path class="ear inner-ear" d="M261 75 Q251 35 261 34 Q271 35 267 77Z"/>
+        <path class="ear ear-second" d="M277 88 Q282 35 299 40 Q311 47 289 98Z"/>
+        <ellipse class="bunny-body" cx="267" cy="171" rx="49" ry="57"/>
+        <circle class="bunny-head" cx="264" cy="112" r="39"/>
+        <circle class="cheek" cx="241" cy="125" r="8"/><circle class="cheek" cx="287" cy="125" r="8"/>
+        <circle class="eye" cx="251" cy="108" r="3.5"/><circle class="eye" cx="277" cy="108" r="3.5"/>
+        <path class="nose" d="M260 117 Q264 113 268 117 Q264 124 260 117Z"/>
+        <path class="bunny-smile" d="M264 123 Q257 131 252 125 M264 123 Q271 131 276 125"/>
+        <path class="paw" d="M231 148 Q213 141 201 157 Q195 168 208 173 Q221 171 233 162Z"/>
+      </g>
+      <path class="tiny-heart" d="M210 70 C199 58 185 74 210 91 C235 74 221 58 210 70Z"/>
     </svg>
-    <p class="caption">A small hug. Nothing more needs to be said.</p>
+    <p class="caption">A warm little hug, just because.</p>
   </div>
 </section>
 
 <section>
   <p class="eyebrow">If you're open to it</p>
   <div class="invite">
-    <h2>Can we meet this December?</h2>
-    <p>I'd like us to spend a little time together, talk properly and see how we feel. No pressure. I would just appreciate the chance.</p>
+    <h2>Can we see each other soon?</h2>
+    <p>Ngisafisa sithole iskhathi next of next week sibonane.</p>
   </div>
 </section>
 
